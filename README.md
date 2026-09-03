@@ -3,8 +3,7 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=yahaya-Salisu&label=Profile%20views&color=blue&style=flat" alt="profile views" />
-
-
+<br />
 <img src="https://img.shields.io/badge/Security_Researcher-&_Triager-informational?style=for-the-badge&logo=ethereum&color=8A2BE2" />
 
 
