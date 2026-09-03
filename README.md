@@ -4,12 +4,8 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=yahaya-Salisu&label=Profile%20views&color=blue&style=flat" alt="profile views" />
 
-<img src="https://img.shields.io/badge/Security_Researcher-&_Triager-informational?style=for-the-badge&logo=ethereum&color=8A2BE2" />
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yahaya-Salisu&show_icons=true&theme=radical" />
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=yahaya-Salisu&theme=radical" />
-</p>
+<img src="https://img.shields.io/badge/Security_Researcher-&_Triager-informational?style=for-the-badge&logo=ethereum&color=8A2BE2" />
 
 
 ### About Me
