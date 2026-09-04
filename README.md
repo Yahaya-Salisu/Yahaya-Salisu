@@ -17,11 +17,11 @@ Track record includes validated **High and Medium severity findings** across Cod
 
 |  **Metric** | **Count** |
 | :--- | :-- |
-| 🐞 Total Bugs | 31 |
+| 🐞 Total Bugs | 32 |
 | 🔴 Critical Severity | 1 |
 | 🟠 High Severity | 5 |
-| 🟡 Medium Severity | 8 |
-| 🟢 Low Severity | 17 |
+| 🟡 Medium Severity | 10 |
+| 🟢 Low Severity | 16 |
 
 
 ### Public Competitions
